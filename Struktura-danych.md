@@ -1,0 +1,1 @@
+![](file:///C:/Users/Marcin/Downloads/958d47ae-6848-404e-9e03-58e60c56101e%20(1).png)
